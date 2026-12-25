@@ -68,7 +68,7 @@ li + li { margin-top: 4px; }
   display: inline-block; padding: 9px 16px; border-radius: 6px; font-weight: 600; font-size: 15px;
   text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--surface);
 }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary { background: #7d3cf0; border-color: #7d3cf0; color: #fff; }
 .btn:hover { filter: brightness(1.08); }
 
 .shot { margin: 32px 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
